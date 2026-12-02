@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-24T20:03:40.270Z",
+  "generated": "2026-12-02T06:44:29.722Z",
   "seasons": [
     {
       "year": 2026,
       "teams": 138,
       "games": 892,
-      "final": 822,
-      "championships": 3
+      "final": 891,
+      "championships": 10
     },
     {
       "year": 2025,
